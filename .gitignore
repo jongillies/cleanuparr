@@ -1,0 +1,4 @@
+# local config dir used only for dev (production data lives on the NAS)
+config/
+.env
+.DS_Store

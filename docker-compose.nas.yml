@@ -1,0 +1,10 @@
+# NAS deployment override — used by nas-automation/playbooks/cleanuparr.yml
+# Usage: docker compose -f docker-compose.yml -f docker-compose.nas.yml up -d
+#
+# Bind-mounts the canonical config directory shared with the old Ansible-on-media
+# deployment so cleanuparr.db and settings carry over.
+services:
+  cleanuparr:
+    platform: linux/amd64
+    volumes:
+      - /volume1/vol1/cleanuparr/config:/config
